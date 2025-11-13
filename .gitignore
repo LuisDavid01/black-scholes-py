@@ -1,0 +1,94 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.bak
+*.pyc
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project-specific files
+instance/ # Flask instance folder
+.webassets-cache # Flask-Webassets cache
+.ipynb_checkpoints # Jupyter Notebook checkpoints
+profile_default/ # IPython profile
+ipython_config.py # IPython config
+.python-version # pyenv
+celerybeat-schedule # Celery beat schedule file
+*.sage.py # SageMath files
+.spyderproject # Spyder project settings
+.spyproject # Spyder project settings
+.ropeproject # Rope project settings
+.mypy_cache/ # mypy cache
+.dmypy.json
+dmypy.json
+
+# Django specific
+*.log
+local_settings.py
+db.sqlite3
+
+# Scrapy specific
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
